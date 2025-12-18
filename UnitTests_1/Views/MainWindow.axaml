@@ -1,0 +1,36 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:UnitTests_1.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="850"
+        x:Class="UnitTests_1.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="UnitTests_1">
+
+    <Design.DataContext>
+        <!-- This only sets the DataContext for the previewer in an IDE,
+             to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
+        <vm:MainWindowViewModel/>
+    </Design.DataContext>
+
+    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" >
+        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Клиент:" FontWeight="600" FontSize="20"/>
+        <ComboBox HorizontalAlignment="Center" Width="300" ItemsSource="{Binding Clients}" Margin="0 0 0 30" SelectedItem="{Binding Name}"></ComboBox>
+        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Номер комнаты:" FontWeight="600" FontSize="20"/>
+        <ComboBox HorizontalAlignment="Center" Width="300" ItemsSource="{Binding Rooms}" Margin="0 0 0 30" SelectedItem="{Binding RoomNumber}"></ComboBox>
+        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Дата с:" FontWeight="600" FontSize="20"/>
+        <DatePicker HorizontalAlignment="Center" SelectedDate="{Binding StartDate}" Margin="0 0 0 30" />
+        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Дата до:" FontWeight="600" FontSize="20"/>
+        <DatePicker HorizontalAlignment="Center" SelectedDate="{Binding EndDate}"  Margin="0 0 0 30" />
+        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Паспорт серия:" FontWeight="600" FontSize="20"/>
+        <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 30" Text="{Binding PassportSeriesNumber, Mode=TwoWay}"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Паспорт номер:" FontWeight="600" FontSize="20"/>
+        <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 30" Text="{Binding PassportNumber, Mode=TwoWay}"/>
+        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Стоимость проживания:" FontWeight="600" FontSize="20"/>
+        <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 30" Text="{Binding Price, Mode=TwoWay}"/>
+        <Button Command="{Binding AddClient}" Content="Записать" Width="200" Background="Black" Foreground="White" FontWeight="600" FontSize="20" HorizontalAlignment="Center" HorizontalContentAlignment="Center" />
+    </StackPanel>
+
+</Window>

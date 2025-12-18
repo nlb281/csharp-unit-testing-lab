@@ -1,0 +1,15 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/CreateUnitTestDialog/TestProjectMapping/=A9463FDA_002DD08A_002D4B02_002DBB5A_002D3C59FAB24518/@EntryIndexedValue">UnitTests_1.Tests</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/CreateUnitTestDialog/TestTemplateMapping/=xUnit/@EntryIndexedValue">33ff99d8-b1ad-4ed5-a4fd-376b97c2c841</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=55a241c7_002D3bc5_002D415a_002D805f_002Dd24ec9b40a31/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="CheckData_EmptyName_Returns1" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_EmptyName_Returns1&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_AllValid_Returns0&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_EmptyRoom_Returns2&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_NullDates_Returns3&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_EndBeforeStart_Returns4&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_InvalidPassportSeries_Returns5&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_InvalidPassportNumber_Returns6&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::411BBF5B-A346-4910-A456-BBEA8C61B0A4::net9.0::UnitTests_1.Tests.ViewModels.MainWindowViewModelTest.CheckData_InvalidPrice_Returns7&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
