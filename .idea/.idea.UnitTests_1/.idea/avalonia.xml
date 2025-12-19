@@ -4,6 +4,7 @@
     <option name="projectPerEditor">
       <map>
         <entry key="UnitTests_1/Views/MainWindow.axaml" value="UnitTests_1/UnitTests_1.csproj" />
+        <entry key="UnitTests_1/Views/SecondWindow.axaml" value="UnitTests_1/UnitTests_1.csproj" />
       </map>
     </option>
   </component>
