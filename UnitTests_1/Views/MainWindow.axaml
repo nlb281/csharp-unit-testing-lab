@@ -15,22 +15,26 @@
         <vm:MainWindowViewModel/>
     </Design.DataContext>
 
-    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" >
-        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Клиент:" FontWeight="600" FontSize="20"/>
-        <ComboBox HorizontalAlignment="Center" Width="300" ItemsSource="{Binding Clients}" Margin="0 0 0 30" SelectedItem="{Binding Name}"></ComboBox>
-        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Номер комнаты:" FontWeight="600" FontSize="20"/>
-        <ComboBox HorizontalAlignment="Center" Width="300" ItemsSource="{Binding Rooms}" Margin="0 0 0 30" SelectedItem="{Binding RoomNumber}"></ComboBox>
-        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Дата с:" FontWeight="600" FontSize="20"/>
-        <DatePicker HorizontalAlignment="Center" SelectedDate="{Binding StartDate}" Margin="0 0 0 30" />
-        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Дата до:" FontWeight="600" FontSize="20"/>
-        <DatePicker HorizontalAlignment="Center" SelectedDate="{Binding EndDate}"  Margin="0 0 0 30" />
-        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Паспорт серия:" FontWeight="600" FontSize="20"/>
-        <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 30" Text="{Binding PassportSeriesNumber, Mode=TwoWay}"/>
-        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Паспорт номер:" FontWeight="600" FontSize="20"/>
-        <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 30" Text="{Binding PassportNumber, Mode=TwoWay}"/>
-        <TextBlock HorizontalAlignment="Center" Margin="0 0 0 15" Text="Стоимость проживания:" FontWeight="600" FontSize="20"/>
-        <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 30" Text="{Binding Price, Mode=TwoWay}"/>
-        <Button Command="{Binding AddClient}" Content="Записать" Width="200" Background="Black" Foreground="White" FontWeight="600" FontSize="20" HorizontalAlignment="Center" HorizontalContentAlignment="Center" />
-    </StackPanel>
+
+        <StackPanel  VerticalAlignment="Center" HorizontalAlignment="Center" >
+            <Button Command="{Binding OpenWindow}" Content="Перейти на второе окно" Width="300" Background="Black" Foreground="White" Margin="10 0 0 50 " FontWeight="600" FontSize="18" HorizontalContentAlignment="Center"/>
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 10" Text="Клиент:" FontWeight="600" FontSize="18"/>
+            <ComboBox HorizontalAlignment="Center" Width="300" ItemsSource="{Binding Clients}" Margin="0 0 0 10" SelectedItem="{Binding Name}"></ComboBox>
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 10" Text="Номер комнаты:" FontWeight="600" FontSize="18"/>
+            <ComboBox HorizontalAlignment="Center" Width="300" ItemsSource="{Binding Rooms}" Margin="0 0 0 10" SelectedItem="{Binding RoomNumber}"></ComboBox>
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 10" Text="Дата с:" FontWeight="600" FontSize="18"/>
+            <DatePicker HorizontalAlignment="Center" SelectedDate="{Binding StartDate}" Margin="0 0 0 10" />
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 10" Text="Дата до:" FontWeight="600" FontSize="18"/>
+            <DatePicker HorizontalAlignment="Center" SelectedDate="{Binding EndDate}"  Margin="0 0 0 10" />
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 10" Text="Паспорт серия:" FontWeight="600" FontSize="18"/>
+            <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 10" Text="{Binding PassportSeriesNumber, Mode=TwoWay}"/>
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 10" Text="Паспорт номер:" FontWeight="600" FontSize="18"/>
+            <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 10" Text="{Binding PassportNumber, Mode=TwoWay}"/>
+            <TextBlock HorizontalAlignment="Center" Margin="0 0 0 10" Text="Стоимость проживания:" FontWeight="600" FontSize="18"/>
+            <TextBox HorizontalAlignment="Center" Width="300" Margin="0 0 0 10" Text="{Binding Price, Mode=TwoWay}"/>
+            <Button Command="{Binding AddClient}" Content="Записать" Width="200" Background="Black" Foreground="White" FontWeight="600" FontSize="18" HorizontalAlignment="Center" HorizontalContentAlignment="Center" />
+        </StackPanel>
+
+    
 
 </Window>

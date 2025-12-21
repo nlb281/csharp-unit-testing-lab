@@ -1,6 +1,8 @@
 ﻿using System;
 using System.Collections.ObjectModel;
 using System.Linq;
+using UnitTests_1.Models;
+using UnitTests_1.Views;
 
 namespace UnitTests_1.ViewModels;
 
@@ -116,5 +118,12 @@ public partial class MainWindowViewModel : ViewModelBase
 
         if (result != 0)
             Console.WriteLine("Check data");
+    }
+
+    public void OpenWindow()
+    {
+        StaticFields.window = StaticFields.oldWindow;
+        (new SecondWindow()).Show();
+        StaticFields.window.Close();
     }
 }

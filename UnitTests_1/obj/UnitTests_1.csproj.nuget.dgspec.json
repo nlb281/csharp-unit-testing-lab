@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\nekit\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj": {}
+    "C:\\Users\\dsonin\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\nekit\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj": {
+    "C:\\Users\\dsonin\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\nekit\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj",
+        "projectUniqueName": "C:\\Users\\dsonin\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj",
         "projectName": "UnitTests_1",
-        "projectPath": "C:\\Users\\nekit\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj",
-        "packagesPath": "C:\\Users\\nekit\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\nekit\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\obj\\",
+        "projectPath": "C:\\Users\\dsonin\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\UnitTests_1.csproj",
+        "packagesPath": "C:\\Users\\dsonin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\dsonin\\RiderProjects\\csharp-unit-testing-lab\\UnitTests_1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\nekit\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\dsonin\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -85,7 +85,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -20,6 +20,14 @@ public class SecondWindowViewModel : ViewModelBase
         get => _name;
         set => SetProperty(ref _name, value);
     }
+    
+    private string? _selectedPartnerType;
+    public string? SelectedPartnerType
+    {
+        get => _selectedPartnerType;
+        set => SetProperty(ref _selectedPartnerType, value);
+    }
+
 
     private string? _director;
 
@@ -69,14 +77,63 @@ public class SecondWindowViewModel : ViewModelBase
         set => SetProperty(ref _rating, value);
     }
 
-    public int CheckData(string? PartnerType,
-        string? Name,
-        string? Director,
-        string? Email,
-        string? Phone,
-        string? Adress,
-        string? Inn,
-        string? Rating);
+    public int CheckData2(
+        string? partnerType,
+        string? name,
+        string? director,
+        string? email,
+        string? phone,
+        string? adress,
+        string? inn,
+        string? rating)
+    {
+        if (string.IsNullOrWhiteSpace(partnerType))
+            return 1;
+        
+        if (string.IsNullOrWhiteSpace(name))
+            return 2;
+        
+        if (string.IsNullOrWhiteSpace(director))
+            return 3;
+        
+        if (string.IsNullOrWhiteSpace(email) || !email.Contains("@"))
+            return 4;
+        
+        if (string.IsNullOrWhiteSpace(phone) ||
+            phone.Length < 10 ||
+            !phone.All(char.IsDigit))
+            return 5;
+        
+        if (string.IsNullOrWhiteSpace(adress))
+            return 6;
+        
+        if (string.IsNullOrWhiteSpace(inn) ||
+            !(inn.Length == 10 || inn.Length == 12) ||
+            !inn.All(char.IsDigit))
+            return 7;
+        
+        if (!int.TryParse(rating, out int r) || r < 1 || r > 5)
+            return 8;
 
+        return 0;
+    }
+
+    public void addPartner()
+    {
+        int result = CheckData2(
+            SelectedPartnerType,
+            Name,
+            Director,
+            Email,
+            Phone,
+            Adress,
+            INN,
+            Rating);
+
+        if (result != 0)
+        {
+            Console.WriteLine($"Ошибка: {result}");
+        }
+    }
 
 }
